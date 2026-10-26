@@ -8,6 +8,7 @@ Add a short description of our project here.
 - Aya Lakhoitri
 - Amine Ait Yakoub
 - Melissa Luk
+- Sara Noori
 
 ## Meeting Notes
 Add team meeting notes here.
