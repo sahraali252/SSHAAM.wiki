@@ -1,27 +1,23 @@
 
 # SOEN 341 Project — CareerConnect
 
-## Project Description
+## Welcome
 
-CareerConnect is a job search and application tracking platform developed as part of the SOEN 341 Software Process course at Concordia University.
+Welcome to the official project Wiki for CareerConnect, developed by Team SSHAAM as part of the SOEN 341 Software Process course at Concordia University.
 
-The platform connects job seekers with recruiters through a centralized system that simplifies the job search and recruitment process.
+CareerConnect is a job search and application tracking platform designed to connect job seekers with recruiters through a centralized and user-friendly system.
 
-Job seekers can create profiles, upload resumes, browse job postings, and submit applications. Recruiters can create and manage job postings, review applications, and update application statuses.
+## Project Overview
 
-CareerConnect also incorporates AI-assisted features to improve the job search experience, including resume feedback, job matching, and mock interview practice.
+The platform allows job seekers to create professional profiles, upload resumes, browse job opportunities, and track their applications. Recruiters can create and manage job postings, review candidate applications, and update application statuses.
 
-## Project Objectives
+CareerConnect also incorporates AI-assisted features to support candidates throughout their job search and interview preparation.
 
-- Provide a centralized platform for job searching and recruitment.
-- Allow candidates to create profiles and manage resumes.
-- Enable users to browse job postings and submit applications.
-- Allow recruiters to create, edit, and manage job postings.
-- Provide application tracking and status management.
-- Integrate AI-assisted tools to support candidates during their job search.
-- Improve the recruitment process through an organized and user-friendly interface.
+For a detailed explanation of the project, its objectives, and its features, visit the [Project Description](Project-Description) page.
 
 ## Team Members
+
+Our project is developed by Team SSHAAM.
 
 | Team Member | Role |
 |---|---|
@@ -31,23 +27,31 @@ CareerConnect also incorporates AI-assisted features to improve the job search e
 | Melissa Luk | Development Team |
 | Sara Noori | Development Team |
 
+For more information about the team and individual responsibilities, visit the [Team Members](Team-Members) page.
+
 ## Project Development
 
-The project was developed incrementally through four sprints.
+The project was developed incrementally through four development sprints.
 
-- **Sprint 1:** Initial project planning, requirements analysis, and foundational development.
-- **Sprint 2:** User profiles and resume management functionality.
+- **Sprint 1:** Project planning, requirements analysis, and foundational development.
+- **Sprint 2:** User profile and resume management functionality.
 - **Sprint 3:** Recruiter dashboard, job posting management, and application review functionality.
-- **Sprint 4:** AI-assisted features, job-sharing functionality, duplicate-application prevention, testing, and final project documentation.
+- **Sprint 4:** AI-assisted features, job-sharing functionality, duplicate-application prevention, testing, and final documentation.
 
-## Wiki Contents
+## Wiki Documentation
 
-Use the Wiki pages to explore the project's documentation:
+This Wiki serves as the central documentation space for CareerConnect.
 
-- **Project Description:** Overview, objectives, and scope.
-- **Team Members:** Team information and responsibilities.
-- **Meeting Notes:** Records of team meetings, decisions, and task assignments.
+The following pages provide additional information about the project:
+
+- **[Project Description](Project-Description):** Project overview, objectives, target users, technologies, and main features.
+- **[Team Members](Team-Members):** Team composition and individual responsibilities.
+- **[Meeting Notes](Meeting-Notes):** Meeting minutes, discussions, decisions, and task assignments.
+
+Additional documentation may be added as the project develops.
 
 ## Repository
+
+The source code, development history, and project contributions are available on GitHub.
 
 [CareerConnect — SSHAAM GitHub Repository](https://github.com/sahraali252/SSHAAM)
