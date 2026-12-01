@@ -1,9 +1,4 @@
 
-## 3. Setup Instructions
-
-**Page title:** `Setup Instructions`
-
-```markdown
 # Setup Instructions
 
 ## 1. Prerequisites
